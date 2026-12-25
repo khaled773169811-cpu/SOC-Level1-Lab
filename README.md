@@ -13,7 +13,7 @@ SOC Level 1 Practical lab documentation
   - 4624: Successful Logon
   - 4625: Failed Logon
   - 4634: Account Logoff (Session End)
-  - 4648: Logon Using Explicit Credentails
+  - 4648: Logon Using Explicit Credentials
   - 4688: Process Creation
   - 7045: Service Installed (Persistence)
   - 1102: Audit Log Cleared (Defense Evasion)
